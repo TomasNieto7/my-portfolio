@@ -1,0 +1,18 @@
+# Ignore local dependencies (Docker will install its own inside the container)
+node_modules
+.next
+out
+build
+
+# Ignore local environment files
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Ignore Git files and documentation
+.git
+.gitignore
+README.md
+Dockerfile
+.dockerignore
